@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+<style>
+    body{
+        background-color: #F7F6D3;
+        color: #B8DB80;
+        font-weight: bold;
+        font-family: "Lucida Console", "Courier New", monospace;
+    }
+    #abtschool{
+        text-align: left;
+    }
+    #container1{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin: auto;
+        box-shadow: 0 0 10px #B8DB80;
+    }
+    #container2{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin: auto;
+        box-shadow: 0 0 10px #B8DB80;
+    }
+    #readmore{
+        display: flex;   
+        justify-content: center;
+        flex-direction: column; 
+        align-items: center;
+        margin: auto;
+        box-shadow: 0 0 10px #B8DB80;
+    }
+    nav{
+		background-color: #FFE4EF;
+	}
+	#textofnav{
+		color: #F39EB6;
+		font-family: "Lucida Console", "Courier New", monospace;
+		font-weight: bold;
+		font-size: 20px;
+		position: relative;
+	}
+	#textofnav::after{
+		content: '';
+		height: 4px;
+		width: 0%;
+		margin: 0 auto;
+		background-color: #F39EB6;
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		transition: all 0.3s;
+	}
+	#textofnav:hover::after{
+		width: 100%;
+	}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md bg-default navbar-dark fixed-top">
+<!-- navbar -->
+	<div class="container-fluid">
+		<a class="navbar-brand" href="index.html"><img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8b5611eb-ff3a-407f-9adc-e116a23373fc/OBMC+LOGO+2024-04.png" style="width: 50px; height: 50px;" id="logo"></a>
+		
+		<div class="collapse navbar-collapse">
+			<ul class="navbar-nav mx-auto">
+				<li class="nav-item">
+					<a class="nav-link text-default" href="index.html" id="textofnav">Home</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link text-default" href="page2.html" id="textofnav">Grade Calculator</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link text-default" href="page3.html" id="textofnav">Clubs</a>
+				</li>
+			</ul>
+            <form class="d-flex">
+				<input class="form-control" type="search" placeholder="Search...">
+				<button class="btn btn-outline-default" type="submit" id="searchbutton">Seach</button>
+			</form>
+		</div>
+	</div>
+</nav>
+
+<br><br><br><br><br>
+
+<div class="col-md-11 p-3 rounded" id="container1" style="background-color: #B8DB80; color: #F7F6D3;">
+    <h1>Welcome to OBMC</h1>
+    <p>O.B. Montessori Center - Fairview</p>
+</div>
+
+<br>
+
+    <!-- About Our School -->
+<div class="col-md-11 p-3 rounded" id="container2" style="background-color: #B8DB80; color: #F7F6D3;">
+<div class="row">
+<div class="col-md-5 rounded ms-3">
+    <img src="classroom.png" style="width: 500px; height: 400px;">
+</div>
+<div class="col-md-5 rounded" id="abtschool">
+    <h2>About Our School</h2>
+
+    <p>Welcome to the O.B. Montessori Center in Fairview!</p>
+    <p>We are a progressive pre-kindergarten to Grade 12 co-educational school, offering a viable alternative to international schools. At OBMC, we blend tradition and innovation to prepare a child for life.</p>
+    <p>Our mission is to transform our students into self-developing and productive individuals who can succeed, lead, and influence the future of an ever-changing world.</p>
+    <p>Explore our programs and discover the vibrant community that makes OBMC a unique place for children to grow and develop.</p>
+</div>
+</div>
+</div>
+
+<br><br>
+
+    <!-- Read More -->
+<div class="col-md-11 rounded p-3" id="readmore" style="background-color: #B8DB80; color: #F7F6D3;">
+    <button type="submit" class="btn btn-default" py-click="more" style="color: #F7F6D3;">Read more</button>
+</div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>

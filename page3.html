@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+<style>
+    body{
+        display: flex;   
+        justify-content: center;
+        flex-direction: column; 
+        align-items: center;
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoR-PAL9otBfTEN_VvbgIbcG7zxDRzVMxbVA&s');
+        background-repeat: no-repeat;
+	    background-size: cover;
+	    background-position: fixed;
+        font-family: "Lucida Console", "Courier New", monospace;
+    }
+    #container1{
+        padding: 25px;
+        border-radius: 12px;
+        background-color: #FFE4EF;
+        box-shadow: 0 0 10px #F39EB6;
+        text-align: center;
+        width: 600px;
+        color: #F39EB6;
+        font-weight: bold;
+    }
+    #clubinfo{
+        padding: 25px;
+        border-radius: 12px;
+        background-color: #F7F6D3;
+        box-shadow: 0 0 10px #B8DB80;
+        text-align: center;
+        width: 600px;
+        color: #B8DB80;
+        font-weight: bold;
+    }
+    nav{
+		background-color: #FFE4EF;
+	}
+	#textofnav{
+		color: #F39EB6;
+		font-family: "Lucida Console", "Courier New", monospace;
+		font-weight: bold;
+		font-size: 20px;
+		position: relative;
+	}
+	#textofnav::after{
+		content: '';
+		height: 4px;
+		width: 0%;
+		margin: 0 auto;
+		background-color: #F39EB6;
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		transition: all 0.3s;
+	}
+	#textofnav:hover::after{
+		width: 100%;
+	}
+
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md bg-default navbar-dark fixed-top">
+<!-- navbar -->
+	<div class="container-fluid">
+		<a class="navbar-brand" href="index.html"><img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8b5611eb-ff3a-407f-9adc-e116a23373fc/OBMC+LOGO+2024-04.png" style="width: 50px; height: 50px;" id="logo"></a>
+		
+		<div class="collapse navbar-collapse">
+			<ul class="navbar-nav mx-auto">
+				<li class="nav-item">
+					<a class="nav-link text-default" href="index.html" id="textofnav">Home</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link text-default" href="page2.html" id="textofnav">Grade Calculator</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link text-default" href="page3.html" id="textofnav">Clubs</a>
+				</li>
+			</ul>
+            <form class="d-flex">
+				<input class="form-control" type="search" placeholder="Search...">
+				<button class="btn btn-outline-default" type="submit" id="searchbutton">Seach</button>
+			</form>
+		</div>
+	</div>
+</nav>
+
+<br><br><br><br><br>
+
+<!-- main container -->
+<div id="container1">
+    <h1>School Club Information</h1>
+
+    <br>
+
+    <h2>School Clubs:</h2>
+    <!-- dropdown form for the clubs -->
+    <select id="clubs1" class="form-select">
+        <option selected disabled>Select a Club...</option>
+        <option>Math Club</option>
+        <option>Science Club</option>
+        <option>Communications Arts Club</option>
+        <option>Social Science Club</option>
+        <option>Cadet Officer Candidate Course</option>
+        <option>Volleyball Varsity</option>
+        <option>Basketball Varsity</option>
+        <option>Marching Band</option>
+        <option>Glee Club</option>
+        <option>Dance Club</option>
+    </select>
+
+    <br>
+
+    <!-- runs the code -->
+    <button type="submit" class="btn btn-default" py-click="clubgen" style="color: #F39EB6; font-size: 25px;">Get School Club Information</button>
+</div>
+
+<br><br>
+
+<div id="clubinfo">
+    <h2>Club Information:</h2>
+</div>
+
+<script type="py" src="page3.py"></script>
+</body>
+</html>
